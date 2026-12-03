@@ -1,0 +1,9 @@
+mapping_version: "0.1.0"
+thresholds:
+  uci_pass: 10
+  bsu_pass: 4
+  bsu_risk_max: 3
+
+risk_class:
+  low: 0.3
+  high: 0.6
